@@ -1,0 +1,6 @@
+# requirements.in
+playwright
+deepface
+tensorflow
+tensorflow-metal; sys_platform == 'darwin'  # For GPU acceleration on your Mac
+pip-tools
